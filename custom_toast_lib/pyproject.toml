@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cutsom_toast"
+version = "0.1.0"
+description = "Универсални графични диалози за избор на файлове и автоматично зареждане/запазване на Pandas DataFrames."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Стоян Методиев" }
+]
+keywords = ["gui", "toast", "tkinter", "popup_message"]
+
+dependencies = [
+    
+]
+
+[project.optional-dependencies]
+# Допълнителни зависимости, ако ще ползваш Parquet формат
+parquet = ["pyarrow>=10.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
